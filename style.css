@@ -1,0 +1,102 @@
+.hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  
+  /* Horizontal left alignment with spacing */
+  display: flex;
+  justify-content: flex-start; /* Pushes all items to the left */
+  align-items: center;         /* Keeps items centered vertically */
+  gap: 4rem;                   /* Adds even space between each item */
+  
+  padding: 0 4rem;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+.hud a {
+  color: #ffffff;
+  text-decoration: none; /* Optional: removes the default underline */
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Push body content down so the fixed HUD doesn't cover it */
+body {
+  padding-top: 20px; 
+  margin: 1;
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
+.content-box {
+  width: 1000px;
+  max-width: 90%;
+  height: auto;
+  margin: 40px auto;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: rgba(30, 30, 47, 0);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.text-content {
+  flex: 1; /* Lets the text column fill the remaining space */
+}
+
+.text-content br {
+  display: none;
+}
+
+.content-box img {
+  width: 200px;      /* Sets a clean width for the image column */
+  max-width: 45%;    /* Ensures the image never crowds out the text */
+  height: auto;
+  border-radius: 8px;
+}
+
+.content-box-landscape img {
+  width: 400px;      /* Sets a clean width for the image column */
+  height: auto;
+  border-radius: 8px;
+}
+
+.content-box-landscape {
+  width: 1000px;
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 2rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.text-content {
+  flex: 1;       /* Fills all remaining space next to the 400px image stack */
+  min-width: 0;
+}
+
+.vertical-stack {
+  flex: 0 0 400px; /* Locks the right column to exactly 400px */
+  max-width: 45%;  /* Shrinks gracefully on smaller screens */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vertical-stack img {
+  width: 100%;     /* Fills the full 400px width of .vertical-stack */
+  height: auto;
+  border-radius: 8px;
+}
+

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Island Escapists</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top HUD -->
+  <header class="hud">
+    <a href="Home.html">Home</a>
+    <a href="Projects.html">Projects</a>
+    <a href="GDT-Resume.pdf">Resume</a>
+  </header>
+
+  <!-- Your existing main content -->
+  <main class="content-box-landscape">
+
+    <!-- Left Side: Text Content -->
+    <div class="text-content">
+        <h1>Island Escapists</h1>
+        <p>Github Link: <br><a href="https://github.com/LennyCHJ/GE-Assignment-Survival-Game">GE-Assignment-Survival-Game</a></p>
+        <p>When we were deciding on the idea of the game, we wanted a survival based mechanics such as The Forest and physics engines such as Garry's mod.</p>
+    </div>
+
+    <!-- Right Side: Image -->
+    <img src="image6.png" alt="Island Escapists">
+  </main>
+
+  <main class="content-box-landscape">
+
+    <!-- Left Side: Text Content -->
+    <div class="text-content">
+        <p>
+          My most of my work was focused on the 2D elements and UI, one of the main workloads was the inventory system. 
+          I wanted to make a grid by grid inventory similarly to Minecraft, which was a complicated task as I wanted the
+          each grid to store an item and the amount. Alongside this, I wanted the grid should be able to detect the mouse 
+          and transfer items with amount when dragging to an emopty slot.
+        </p>
+        <p>
+          My solution for this was to create Slot script and create a list of Slots, since I plan to add hotbars and armor slots, each slot has 
+          their own type with their own functions. Each slot carries a ItemSO an amount integer, and the default value of both is null. So when 
+          the item is added it is placed at a empty slot, and when a the same item is added it would stack over, adding the amount of that item.
+        </p>
+    </div>
+
+    <!-- Right Side: Image -->
+    <img src="image4.png" alt="Inventory">
+  </main>
+
+  <main class="content-box-landscape">
+
+    <!-- Left Side: Text Content -->
+    <div class="text-content">
+        <p>
+          The crafting mechanics uses a similar method filling the crafting list with RecipeSOs, where each recipe button contains a Recipe 
+          list with a ItemSO and the item required amount. The game checks your all slots in your inventory, for the ItemSO listed in the recipe 
+          and the amount you have of it. The craft button would highlight a bright yellow color and becomes clickable, when enough materials are 
+          present in the inventory. There are some recipes that is only accessible when conditions are filled, such as the ingots being accessible 
+          when the character is near the furnace.
+        </p>
+    </div>
+
+    <!-- Right Side: Image -->
+    <div class= "vertical-stack">
+      <img src="image7.png" alt="Furnace">
+      <img src="image5.png" alt="Crafting">
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
